@@ -1,0 +1,78 @@
+body{
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+
+
+
+}
+
+.form-img{
+  height: 100vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+.image-wrapper {
+  position: relative;
+}
+
+.image-text {
+  margin-top: 5rem;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  
+}
+
+.image-text h1 {
+  font-weight: bold;
+  color: #624d90;
+}
+
+.image-text p {
+  font-size: 14px;
+  color: #5a4686;
+}
+
+@media (max-width: 767px) {
+.form-img{
+  width: 100%;
+  height: 300px;
+}
+.image-text {
+  margin-top: 0.5rem;
+  top: 10px;
+  left: 5px;
+}
+.image-text h1{
+  font-size: 18px;
+}
+ 
+}
+
+.header{
+  color: #553895;
+}
+.pink-btn{
+  background-color: #553895;
+  color: white;
+  font-weight: bold;
+}
+
+.custom-input {
+
+  border: 1px solid #6f4f76;
+  border-radius: 5;
+  background-color: transparent;
+  padding: 8px 5px;
+}
+
+.custom-input:focus {
+ border: 2px solid #553895;
+  box-shadow: none;
+}
+
+.form-lable{
+  color: #231b32;
+}
