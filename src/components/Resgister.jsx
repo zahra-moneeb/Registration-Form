@@ -22,7 +22,7 @@ export default function Register() {
       email: data.email,
       password: data.password
     });
-    setSuccess("registration compleated succefully.")
+    setSuccess("Registration compleated succefully.")
   }
 
     function handleReset() {
@@ -54,7 +54,7 @@ export default function Register() {
               
 
                  <h1 className='header mb-5'>Create acount</h1>
-                  {success && <div className="text-primary">{success}</div>}
+                  {success && <div className="text-success  border border-success rounded-2  p-2 ">{success}</div>}
 
                     <div className='form-lable fw-semibold'>Full Name</div>
                     { errors.fullname && <div className="text-danger ">{errors.fullname.message}</div>}
@@ -107,7 +107,7 @@ export default function Register() {
                     </div>
                     
                     
-                    <button className='btn btn-primary pink-btn w-100' type="submit" disabled={!isValid || isSubmitting}>
+                    <button className='btn btn-primary pink-btn w-100 my-3' type="submit" disabled={!isValid || isSubmitting}>
                       Register
                     </button>
                      <button className='btn btn-warning  w-100' type="button" onClick={handleReset} >rest form</button>
