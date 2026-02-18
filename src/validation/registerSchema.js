@@ -14,12 +14,12 @@ export const registSchema = yup.object({
     password: yup
     .string()
     .required("password is required")
-    .min(6, "at least 6 charachters"),
+    .min(4, "minimum 4 charachter"),
 
     confirmPassword: yup
     .string()
     .required("this field is required")
-    .oneOf([yup.ref("password")], "Password do not match.")
+    .oneOf([yup.ref("password")], "Password doesn't match.")
 
 
 
